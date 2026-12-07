@@ -37,6 +37,7 @@ Public Key  : https://github.com/skoqaq.gpg
 | [**tsec-clienterr**](https://github.com/skoqaq/tsec-clienterr) | Collection of Tencent T-Sec WAF default error pages | `HTML` `Security` |
 | [**Nginx_Error_Page**](https://github.com/skoqaq/Nginx_Error_Page) | Clean custom error page templates for Nginx | `Nginx` `HTML/CSS` |
 | [**del-gitlab-repos**](https://github.com/skoqaq/del-gitlab-repos) | Interactive curses TUI for batch-deleting GitLab repos | `Python` `CLI` |
+| [**wechatpay-bill-utils**](https://github.com/skoqaq/wechatpay-bill-utils) | CLI utilities for WeChat Pay bill archive extraction | `Python` `CLI` |
 
 ---
 
