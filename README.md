@@ -11,9 +11,9 @@
 ```text
 sakocat@skoqaq
 --------------
-Focus       : Cloud Computing / Edge Workers / Automation & Security
+Focus       : Cloud Computing / Edge Workers / Automation & Code Signing
 Languages   : Python · Go · JavaScript / TypeScript · PHP · SQL
-Infra       : Cloudflare · Nginx · Linux · Docker · GitHub Actions
+Infra       : Cloudflare · Nginx · Linux · Windows · Docker · GitHub Actions
 GPG Key     : 6898 8B8A D982 3406 8A2F D9B1 5C6D 3E65 DFCD 885B
 Public Key  : https://github.com/skoqaq.gpg
 ```
@@ -32,12 +32,14 @@ Public Key  : https://github.com/skoqaq.gpg
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| [**win-sign-helper**](https://github.com/skoqaq/win-sign-helper) | Windows Authenticode (`signtool` / SimplySign `ssign`) & GPG release signing helper | `Python` `Security` `CLI/GUI` |
+| [**Cloudflare_IP_Scanner**](https://github.com/skoqaq/Cloudflare_IP_Scanner) | Cloudflare Anycast IP latency, colo & speed scanner (signed Windows releases) | `Python` `Network` |
 | [**passless**](https://github.com/skoqaq/passless) | Serverless cloud password vault running on edge workers | `JavaScript` `Workers` `Webpack` |
-| [**Cloudflare_IP_Scanner**](https://github.com/skoqaq/Cloudflare_IP_Scanner) | Cloudflare Anycast IP latency & speed scanner | `Python` `Network` |
+| [**cdn-control-panel**](https://github.com/skoqaq/cdn-control-panel) | Lightweight Go/Gin web control panel for CDN & site management | `Go` `Gin` `Web` |
+| [**wechatpay-bill-utils**](https://github.com/skoqaq/wechatpay-bill-utils) | CLI utilities for WeChat Pay bill extraction & CSV merging | `Python` `CLI` |
+| [**del-gitlab-repos**](https://github.com/skoqaq/del-gitlab-repos) | TUI & CLI tool for batch-managing/deleting GitLab repositories | `Python` `CLI` |
 | [**tsec-clienterr**](https://github.com/skoqaq/tsec-clienterr) | Collection of Tencent T-Sec WAF default error pages | `HTML` `Security` |
 | [**Nginx_Error_Page**](https://github.com/skoqaq/Nginx_Error_Page) | Clean custom error page templates for Nginx | `Nginx` `HTML/CSS` |
-| [**del-gitlab-repos**](https://github.com/skoqaq/del-gitlab-repos) | Interactive curses TUI for batch-deleting GitLab repos | `Python` `CLI` |
-| [**wechatpay-bill-utils**](https://github.com/skoqaq/wechatpay-bill-utils) | CLI utilities for WeChat Pay bill archive extraction | `Python` `CLI` |
 
 ---
 
