@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 138" width="432" height="138" role="img" aria-label="wechatpay-bill-utils project card">
+<rect x="0.5" y="0.5" width="431" height="137" rx="12" fill="#F8FAFC" stroke="#CBD5E1"/>
+<rect x="18" y="16" width="32" height="32" rx="9" fill="#E0F2FE" stroke="#BAE6FD"/>
+<g transform="translate(18 16)"><path fill="none" stroke="#0284C7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M10 7.5 H19 L22.5 11 V24.5 H10 Z"/><path fill="none" stroke="#0284C7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M19 7.5 V11 H22.5"/><path fill="none" stroke="#0284C7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M13 15 H19.5"/><path fill="none" stroke="#0284C7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M13 18.5 H19.5"/><path fill="none" stroke="#0284C7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M13 22 H17"/></g>
+<text x="62" y="37" font-size="15.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#0F172A" font-weight="700">wechatpay-bill-utils</text>
+<rect x="378.0" y="21" width="36.0" height="21" rx="10.5" fill="#E0F2FE" stroke="#BAE6FD"/>
+<text x="396.0" y="35.5" font-size="11" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#0284C7" text-anchor="middle">CLI</text>
+<text x="18" y="68" font-size="12.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#475569">Batch archive decryption, directory flattening, and</text>
+<text x="18" y="86" font-size="12.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#475569">deduplicated CSV merging for WeChat Pay bills.</text>
+<line x1="18" y1="104" x2="414" y2="104" stroke="#CBD5E1"/>
+<circle cx="23" cy="119.5" r="4" fill="#3572A5"/>
+<text x="34" y="123" font-size="11.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#475569">Python · CLI · CSV Processing</text>
+</svg>
