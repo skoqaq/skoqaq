@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 186" width="880" height="186" role="img" aria-label="Live profile activity and language telemetry">
+<defs>
+<clipPath id="language-bar"><rect x="472" y="54" width="386" height="10" rx="5"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="429" height="185" rx="12" fill="#111822" stroke="#223042"/>
+<rect x="450.5" y="0.5" width="429" height="185" rx="12" fill="#111822" stroke="#223042"/>
+<text x="22" y="34" font-size="13.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#E6EDF3" font-weight="600">Activity &amp; verification</text>
+<text x="408" y="34" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#64748B" text-anchor="end">Rolling 12 months</text>
+<text x="22.0" y="66" font-size="11" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#94A3B8">Commits</text>
+<text x="22.0" y="98" font-size="23" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#E6EDF3" font-weight="700" style="font-variant-numeric: tabular-nums">685</text>
+<text x="118.5" y="66" font-size="11" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#94A3B8">Pull requests</text>
+<text x="118.5" y="98" font-size="23" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#E6EDF3" font-weight="700" style="font-variant-numeric: tabular-nums">35</text>
+<text x="215.0" y="66" font-size="11" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#94A3B8">Code reviews</text>
+<text x="215.0" y="98" font-size="23" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#E6EDF3" font-weight="700" style="font-variant-numeric: tabular-nums">10</text>
+<text x="311.5" y="66" font-size="11" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#94A3B8">Repositories</text>
+<text x="311.5" y="98" font-size="23" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#E6EDF3" font-weight="700" style="font-variant-numeric: tabular-nums">15</text>
+<line x1="22" y1="126" x2="408" y2="126" stroke="#223042"/>
+<g transform="translate(22 145)" fill="none" stroke="#10B981" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 1 L11 2.8 V7.2 C11 10.2 8.9 12.2 6 13 C3.1 12.2 1 10.2 1 7.2 V2.8 Z"/><path d="M3.8 7 L5.6 8.8 L8.4 5.4"/></g>
+<text x="40" y="156" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#94A3B8">GPG 6898 8B8A D982 3406 8A2F D9B1 5C6D 3E65 DFCD 885B</text>
+<text x="472" y="34" font-size="13.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#E6EDF3" font-weight="600">Languages &amp; platform</text>
+<text x="858" y="34" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#64748B" text-anchor="end">Public sources</text>
+<rect x="472.0" y="54" width="143.98" height="10" fill="#00B4AB" clip-path="url(#language-bar)"/>
+<rect x="615.98" y="54" width="95.34" height="10" fill="#dea584" clip-path="url(#language-bar)"/>
+<rect x="711.32" y="54" width="49.41" height="10" fill="#3178c6" clip-path="url(#language-bar)"/>
+<rect x="760.73" y="54" width="48.64" height="10" fill="#3572A5" clip-path="url(#language-bar)"/>
+<rect x="809.37" y="54" width="48.64" height="10" fill="#012456" clip-path="url(#language-bar)"/>
+<circle cx="476" cy="82" r="3.5" fill="#00B4AB"/>
+<text x="486" y="86" font-size="11.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#E6EDF3">Dart<tspan fill="#64748B"> 37.3%</tspan></text>
+<circle cx="605" cy="82" r="3.5" fill="#dea584"/>
+<text x="615" y="86" font-size="11.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#E6EDF3">Rust<tspan fill="#64748B"> 24.7%</tspan></text>
+<circle cx="734" cy="82" r="3.5" fill="#3178c6"/>
+<text x="744" y="86" font-size="11.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#E6EDF3">TypeScript<tspan fill="#64748B"> 12.8%</tspan></text>
+<circle cx="476" cy="100" r="3.5" fill="#3572A5"/>
+<text x="486" y="104" font-size="11.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#E6EDF3">Python<tspan fill="#64748B"> 12.6%</tspan></text>
+<circle cx="605" cy="100" r="3.5" fill="#012456"/>
+<text x="615" y="104" font-size="11.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#E6EDF3">PowerShell<tspan fill="#64748B"> 12.6%</tspan></text>
+<line x1="472" y1="126" x2="858" y2="126" stroke="#223042"/>
+<text x="472" y="156" font-size="11.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#94A3B8">Debian · Nginx · Docker · Cloudflare · Windows SDK · Actions</text>
+</svg>
